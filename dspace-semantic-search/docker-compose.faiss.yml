@@ -1,0 +1,16 @@
+services:
+  dspace-faiss:
+    build: ./faiss-service
+    container_name: dspace-faiss-semantic
+    environment:
+      - FAISS_MODEL=sentence-transformers/all-MiniLM-L6-v2
+      - FAISS_INDEX_TYPE=IndexFlatIP
+      - FAISS_DATA_DIR=/data/faiss
+    volumes:
+      - faiss_index_data:/data/faiss
+    ports:
+      - "8090:8090"
+    restart: unless-stopped
+
+volumes:
+  faiss_index_data:

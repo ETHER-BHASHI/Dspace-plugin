@@ -1,0 +1,6 @@
+{
+  "name": "DSpace Semantic Studio",
+  "description": "Interactive semantic search sandbox and full-stack Java, Solr, and Angular plugin generator for DSpace institutional repositories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
